@@ -112,8 +112,9 @@ info = Table([["Course", "Intelligent Autonomous Robotics"],
               ["Instructor", "Eng. Noha"],
               ["Team members", "Ahmed Mosaad Yehia  -  ID 2301043"],
               ["", "Mohamed Ahmed Alkassas  -  ID 2301327"],
-              ["", "Ahmed Atef Elpery  -  ID 2301019"]],
-             colWidths=[4 * cm, 9 * cm])
+              ["", "Ahmed Atef Elpery  -  ID 2301019"],
+              ["Source code", P('<link href="https://github.com/MohamedAlkassas5/ur5-robotics-project" color="#13838f">https://github.com/MohamedAlkassas5/ur5-robotics-project</link>', ParagraphStyle("lnk", parent=body, fontSize=9, alignment=0, spaceAfter=0))]],
+             colWidths=[4 * cm, 10.5 * cm])
 info.setStyle(TableStyle([("FONTNAME", (0, 0), (0, -1), "Helvetica-Bold"),
                           ("FONTSIZE", (0, 0), (-1, -1), 10.5),
                           ("TEXTCOLOR", (0, 0), (0, -1), NAVY),
