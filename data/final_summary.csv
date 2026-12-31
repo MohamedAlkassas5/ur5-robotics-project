@@ -1,0 +1,5 @@
+Task,Mean error (mm),Max error (mm),Compared against
+FK - DH / Algebraic / Geometric,1.6091627234843993,4.870295723335681,Measured EE position
+IK - Analytical (Geometric/Algebraic),4.4504958605167306e-13,3.379835448481786e-11,Measured EE pose
+IK - Jacobian DLS (tracking),0.0185534844197051,0.8514865384261281,Measured EE pose
+FK - ML (Deep Learning),48.09909047823358,189.73923667068064,Measured EE position (test trajectories)

@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+.claude/
+*.zip
+UR5_Source_Code_and_Outputs.pdf
